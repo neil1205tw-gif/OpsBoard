@@ -68,6 +68,7 @@ OpsBoard Microservices Demo
 - 優先 TypeScript
 - 風格像內部 admin / ops tool
 - 所有 API 都只能透過 gateway 呼叫
+- 前端只能透過單一環境變數 `VITE_API_BASE_URL` 指向 gateway base URL，不可寫死或新增 incident-service / ops-service 的網址
 - 不要做 landing page / 行銷頁 / 登入頁
 
 ### 基礎設施
