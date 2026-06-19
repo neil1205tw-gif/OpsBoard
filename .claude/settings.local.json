@@ -4,7 +4,10 @@
       "Bash(gh auth *)",
       "PowerShell(gh auth status)",
       "PowerShell(Get-Command gh -ErrorAction SilentlyContinue)",
-      "PowerShell($env:PATH = \"$env:PATH;C:\\\\Program Files\\\\GitHub CLI\"; gh --version)"
+      "PowerShell($env:PATH = \"$env:PATH;C:\\\\Program Files\\\\GitHub CLI\"; gh --version)",
+      "Bash(git push *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
     ]
   }
 }
